@@ -17,6 +17,7 @@ Like a lot of things, I think the answer is "Maybe…" I mean, I'm fairly confid
 This thing. I'm replacing this thing.
 
 [![KRC-900 colour changer video](https://img.youtube.com/vi/smo_1OrfMOQ/0.jpg)](https://www.youtube.com/watch?v=smo_1OrfMOQ)
+
 *▶ [[Watch on YouTube](https://www.youtube.com/watch?v=smo_1OrfMOQ)](https://www.youtube.com/watch?v=smo_1OrfMOQ)*
 
 The KRC-900 colour changer Sarah uses has surprisingly tight tolerances and some fairly weird geometry. It's made using a combination of injection molded plastic, steel plate and heavy gauge wire. Added to that, it's not entirely obvious which dimensions are the important ones.
