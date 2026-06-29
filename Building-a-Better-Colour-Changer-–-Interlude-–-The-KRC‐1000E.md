@@ -36,4 +36,4 @@ Aside from that, the method used to secure the threads appears to be identical, 
 
 And that pretty much covers the KRC-1000E. Posts about the design of our replacement will resume as soon as I work out how to turn 2 hours of PCB design in to something worth watching. It's pretty dry stuff.
 
-Of course, you can check out [[Part 1](https://claude.ai/cowork/Building-a-better-Colour-Changer-Part-1-Designing-hardware)](Building-a-better-Colour-Changer-Part-1-Designing-hardware) and [[Part 2](https://claude.ai/cowork/Building-a-better-Colour-Changer-Part-2-Firing-the-Lasers)](Building-a-better-Colour-Changer-Part-2-Firing-the-Lasers) of this series if you haven't already.
+Of course, you can check out [[Part 1](https://github.com/mage0r/AutoChanger/wiki/Building-a-better-Colour-Changer-%E2%80%93-Part-1-%E2%80%93-Designing-hardware)] and [[Part 2](https://github.com/mage0r/AutoChanger/wiki/Building-a-better-Colour-Changer-%E2%80%93-Part-2-%E2%80%93-Firing-the-Lasers)] of this series if you haven't already.
