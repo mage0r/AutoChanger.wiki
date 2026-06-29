@@ -16,7 +16,7 @@ Which of course meant I now had even more footage. Anyone who does the maths can
 
 So here's a peak at version……3….. I think. Click on through for some of the videos I did actually did manage to finish!
 
-![Version 3 render](https://raw.githubusercontent.com/mage0r/AutoChanger/COMMIT_HASH/images/version3-768x602.jpg)
+![Version 3 render](https://raw.githubusercontent.com/mage0r/AutoChanger/33738be0e0c68960a7f43b2b4b1d92008e5845f5/images/version3-768x602.jpg)
 
 *I'm much better at Renders than Photos.*
 
@@ -38,11 +38,11 @@ And here's where I currently have stupid amounts of unwatchable video footage. I
 
 There has been three iterations of design. Version 1 and 2 looked pretty much the same:
 
-![AutoChanger PCB Version 1.0](https://raw.githubusercontent.com/mage0r/AutoChanger/COMMIT_HASH/images/AutoChanger-768x270.png)
+![AutoChanger PCB Version 1.0](https://raw.githubusercontent.com/mage0r/AutoChanger/33738be0e0c68960a7f43b2b4b1d92008e5845f5/images/AutoChanger-768x270.png)
 
 *Version 1.0*
 
-![AutoChanger PCB Version 1.1](https://raw.githubusercontent.com/mage0r/AutoChanger/COMMIT_HASH/images/v.13.render-768x244.png)
+![AutoChanger PCB Version 1.1](https://raw.githubusercontent.com/mage0r/AutoChanger/33738be0e0c68960a7f43b2b4b1d92008e5845f5/images/v.13.render-768x244.png)
 
 *Version 1.1*
 
@@ -50,7 +50,7 @@ These boards are pretty sweet. Complete custom build, Arduino compatible, makes 
 
 Enter version 1.2 (or 2.0, stupid version numbers.)
 
-![AutoChanger PCB Version 1.2](https://raw.githubusercontent.com/mage0r/AutoChanger/COMMIT_HASH/images/v.15.render-768x238.png)
+![AutoChanger PCB Version 1.2](https://raw.githubusercontent.com/mage0r/AutoChanger/33738be0e0c68960a7f43b2b4b1d92008e5845f5/images/v.15.render-768x238.png)
 
 This model lets me use a fully functioning Arduino Nano instead, saving me a bunch of fiddly soldering. And, if they are screwed, plug and replace!
 
