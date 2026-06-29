@@ -24,7 +24,7 @@ Despite my searching, I couldn't find any nice static pictures of the business e
 
 The main thing that struck me is the switch from injection molded plastic to steel wire to hold the threads.
 
-![Steel wire thread holders](https://raw.githubusercontent.com/mage0r/AutoChanger/COMMIT_HASH/images/Screenshot-2017-06-24-17.46.57-768x322.png)
+![Steel wire thread holders](https://raw.githubusercontent.com/mage0r/AutoChanger/d9d4e653c3f256dcf000fe07fc6244fe5cb8d9be/images/Screenshot-2017-06-24-17.46.57-768x322.png)
 
 *Someone has a fancy wire bender that I don't, and that makes me sad.*
 
