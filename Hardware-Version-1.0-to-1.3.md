@@ -3,8 +3,6 @@ Version numbers on this project get a bit out of hand, but this roughly covers t
 Version 1.0 used an Atmega 328P chip on board.  It was really not reliable and I had a ton of trouble getting them to flash code.
 Version 1.3 uses an Arduino Nano controller and has a single WS2812 LED to indicate the status and location of the carriage.  This was an advantage because I could remove the module and program it if it started playing up.
 
-Confusingly, I named the last compatible software for this hardware "Version 2.0", mainly because it was a complete re-write.  It featured the ability to reprogram the sequence (A feature Sarah did not want, need or use) and that was kind of cool.
-
 ![Circuit Board Render](https://github.com/mage0r/AutoChanger/raw/master/Controller/AutoChanger.png?raw=true "Circuit")
 
 [Schematic Design](https://github.com/mage0r/AutoChanger/blob/master/Controller/AutoChanger.pdf?raw=true "Schematic")
@@ -12,6 +10,12 @@ Confusingly, I named the last compatible software for this hardware "Version 2.0
 This version includes a roll over bent acrylic front plate that was a giant pain in the butt to make at home.
 
 ![Prototype Render](https://github.com/mage0r/AutoChanger/raw/master/Hardware/changer.v.1.6.jpg?raw=true "Render")
+
+Confusingly, I named the last compatible software for this hardware "Version 2.0", mainly because it was a complete re-write.  It featured the ability to reprogram the sequence (A feature Sarah did not want, need or use) and that was kind of cool.
+
+[![AutoChanger Version 2.0 Feature Run Down](https://img.youtube.com/vi/xEOuRG-m6oA/0.jpg)](https://www.youtube.com/watch?v=xEOuRG-m6oA)
+
+*▶ [[Watch on YouTube](https://www.youtube.com/watch?v=xEOuRG-m6oA)](https://www.youtube.com/watch?v=xEOuRG-m6oA)*
 
 The 3+1 blog posts explain how the project got to that state:
 
