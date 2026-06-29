@@ -17,6 +17,7 @@ Like a lot of things, I think the answer is "Maybe…" I mean, I'm fairly confid
 This thing. I'm replacing this thing.
 
 [![KRC-900 colour changer video](https://img.youtube.com/vi/smo_1OrfMOQ/0.jpg)](https://www.youtube.com/watch?v=smo_1OrfMOQ)
+*▶ [[Watch on YouTube](https://www.youtube.com/watch?v=smo_1OrfMOQ)](https://www.youtube.com/watch?v=smo_1OrfMOQ)*
 
 The KRC-900 colour changer Sarah uses has surprisingly tight tolerances and some fairly weird geometry. It's made using a combination of injection molded plastic, steel plate and heavy gauge wire. Added to that, it's not entirely obvious which dimensions are the important ones.
 
@@ -116,7 +117,7 @@ Laser cutters obviously like stuff to be flat. I use a plugin for Sketchup to tu
 
 *5mm Transparent Acrylic*
 
-Speaking of CAM, stay tuned for "[[Building a better Colour Changer – Part 2 – Firing the Lasers](http://heartofpluto.co/2017/05/08/building-a-better-colour-changer-part-2-firing-the-lasers/)](http://heartofpluto.co/2017/05/08/building-a-better-colour-changer-part-2-firing-the-lasers/)" where I cover making my DXF into something physical.
+Speaking of CAM, stay tuned for "[[Building a better Colour Changer – Part 2 – Firing the Lasers](https://github.com/mage0r/AutoChanger/wiki/Building-a-better-Colour-Changer-%E2%80%93-Part-2-%E2%80%93-Firing-the-Lasers)]" where I cover making my DXF into something physical.
 
 This post will be updated with plans once I've got a solid, working version so add it to your watch list.
 
