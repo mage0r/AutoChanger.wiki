@@ -2,6 +2,7 @@ Version numbers on this project get a bit out of hand, but this roughly covers t
 
 Version 1.0 used an Atmega 328P chip on board.  It was really not reliable and I had a ton of trouble getting them to flash code.
 Version 1.3 uses an Arduino Nano controller and has a single WS2812 LED to indicate the status and location of the carriage.  This was an advantage because I could remove the module and program it if it started playing up.
+Version 2.0 keeps the Arduino Nano controller, but included an OLED and a rotary encoder.
 
 ![Circuit Board Render](https://github.com/mage0r/AutoChanger/raw/master/Controller/AutoChanger.png?raw=true "Circuit")
 
@@ -16,6 +17,14 @@ Confusingly, I named the last compatible software for this hardware "Version 2.0
 [![AutoChanger Version 2.0 Feature Run Down](https://img.youtube.com/vi/xEOuRG-m6oA/0.jpg)](https://www.youtube.com/watch?v=xEOuRG-m6oA)
 
 *▶ [[Watch on YouTube](https://www.youtube.com/watch?v=xEOuRG-m6oA)](https://www.youtube.com/watch?v=xEOuRG-m6oA)*
+
+![Version 2.0 Hardware](https://github.com/mage0r/AutoChanger/blob/master/images/IMG_20191212_003805.jpg?raw=true "Version 2.0 hardware, Arduino Nano with OLED")
+
+__Version 2.0 hardware, Arduino Nano with OLED
+
+[![Hardware Version 2.0](https://img.youtube.com/vi/Tv0mWhDU24A/0.jpg)](https://www.youtube.com/watch?v=Tv0mWhDU24A)
+
+*▶ [[Watch on YouTube](https://www.youtube.com/watch?v=Tv0mWhDU24A)](https://www.youtube.com/watch?v=Tv0mWhDU24A)*
 
 The 3+1 blog posts explain how the project got to that state:
 
