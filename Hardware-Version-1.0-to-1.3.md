@@ -2,14 +2,13 @@ Version numbers on this project get a bit out of hand, but this roughly covers t
 
 This version uses an Arduino Nano controller and has a single WS2812 LED to indicate the status and location of the carriage.
 
-![Circuit Board Render](Controller/AutoChanger.png?raw=true "Circuit")
+![Circuit Board Render](https://github.com/mage0r/AutoChanger/raw/master/Controller/AutoChanger.png?raw=true "Circuit")
 
-
-[Schematic Design](Controller/AutoChanger.pdf?raw=true "Schematic")
+[Schematic Design](https://github.com/mage0r/AutoChanger/blob/master/Controller/AutoChanger.pdf?raw=true "Schematic")
 
 This version includes a roll over bent acrylic front plate that was a giant pain in the butt to make at home.
 
-![Prototype Render](Hardware/changer.v.1.6.jpg?raw=true "Render")
+![Prototype Render](https://github.com/mage0r/AutoChanger/raw/master/Hardware/changer.v.1.6.jpg?raw=true "Render")
 
 The 3+1 blog posts explain how the project got to that state:
 
