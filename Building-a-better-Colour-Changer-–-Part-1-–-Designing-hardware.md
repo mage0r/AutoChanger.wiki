@@ -1,6 +1,4 @@
-# Building a better Colour Changer – Part 1 – Designing hardware
-
-*Posted April 25, 2017 by John Spencer*
+*Originally Posted April 25, 2017 by John Spencer*
 
 "Can we make an automatic colour changer? And can we do it cheaper than $500."
 
