@@ -41,7 +41,7 @@ It's a somewhat complicated process. If you're really interested I made a short 
 
 At the hackerspace we use [[Pronterface](http://www.pronterface.com/)](http://www.pronterface.com/) to interface with the laser cutter. It's not really made for dealing with 2D shapes, but it does work.
 
-![The laser cutter](https://raw.githubusercontent.com/mage0r/AutoChanger/d9d4e653c3f256dcf000fe07fc6244fe5cb8d9be/images/Screenshot-2017-05-05-00.04.12-768x470.jpg)
+![The laser cutter](https://raw.githubusercontent.com/mage0r/AutoChanger/refs/heads/master/images/Screenshot-2017-05-05-00.04.12-768x470.png)
 
 And in no time at all I was lasering.
 
