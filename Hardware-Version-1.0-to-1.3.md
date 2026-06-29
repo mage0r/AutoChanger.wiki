@@ -1,6 +1,9 @@
 Version numbers on this project get a bit out of hand, but this roughly covers the first version of the AutoChanger.  The geometry is pretty much nailed down and subsequent versions update the features on the controller board.
 
-This version uses an Arduino Nano controller and has a single WS2812 LED to indicate the status and location of the carriage.
+Version 1.0 used an Atmega 328P chip on board.  It was really not reliable and I had a ton of trouble getting them to flash code.
+Version 1.3 uses an Arduino Nano controller and has a single WS2812 LED to indicate the status and location of the carriage.  This was an advantage because I could remove the module and program it if it started playing up.
+
+Confusingly, I named the last compatible software for this hardware "Version 2.0", mainly because it was a complete re-write.  It featured the ability to reprogram the sequence (A feature Sarah did not want, need or use) and that was kind of cool.
 
 ![Circuit Board Render](https://github.com/mage0r/AutoChanger/raw/master/Controller/AutoChanger.png?raw=true "Circuit")
 
