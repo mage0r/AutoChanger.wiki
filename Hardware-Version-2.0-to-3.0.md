@@ -8,9 +8,13 @@ This version was somewhat short lived as the TinyPico added quite a bump to the 
 
 ![Version 2.2 Back](https://github.com/mage0r/AutoChanger/raw/master/Controller/IMG_20260905_004208.jpeg?raw=true "Back")
 
-[![Hardware Version 2.2](https://img.youtube.com/vi/qVWTJ7HSirs/0.jpg)](https://www.youtube.com/watch?v=qVWTJ7HSirs)
+[![AutoChanger v3.8](https://img.youtube.com/vi/qVWTJ7HSirs/0.jpg)](https://www.youtube.com/watch?v=qVWTJ7HSirs)
 
 *▶ [[Watch on YouTube](https://www.youtube.com/watch?v=qVWTJ7HSirs)](https://www.youtube.com/watch?v=qVWTJ7HSirs)*
+
+[![Programming AutoChanger v3.8](https://img.youtube.com/vi/Hi6fJ_pL7co/0.jpg)](https://www.youtube.com/watch?v=Hi6fJ_pL7co)
+
+*▶ [[Watch on YouTube](https://www.youtube.com/watch?v=Hi6fJ_pL7co)](https://www.youtube.com/watch?v=Hi6fJ_pL7co)*
 
 FEATURES
 --------
