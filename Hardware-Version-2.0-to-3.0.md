@@ -8,9 +8,9 @@ This version was somewhat short lived as the TinyPico added quite a bump to the 
 
 ![Version 2.2 Back](https://github.com/mage0r/AutoChanger/raw/master/Controller/IMG_20260905_004208.jpeg?raw=true "Back")
 
-[![Hardware Version 2.2](https://img.youtube.com/vi/k8ShVijBlNHpEC7E/0.jpg)](https://youtu.be/qVWTJ7HSirs?si=k8ShVijBlNHpEC7E)
+[![Hardware Version 2.2](https://img.youtube.com/vi/qVWTJ7HSirs/0.jpg)](https://www.youtube.com/watch?v=qVWTJ7HSirs)
 
-*▶ [[Watch on YouTube](https://www.youtube.com/watch?v=k8ShVijBlNHpEC7E)](https://youtu.be/qVWTJ7HSirs?si=k8ShVijBlNHpEC7E)*
+*▶ [[Watch on YouTube](https://www.youtube.com/watch?v=qVWTJ7HSirs)](https://www.youtube.com/watch?v=qVWTJ7HSirs)*
 
 FEATURES
 --------
