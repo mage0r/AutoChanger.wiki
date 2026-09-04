@@ -7,13 +7,13 @@ Here's a bit of a run through of how to attach the unit to your knitting machine
 * Install on machine.
 
 * What does everything do?
-![Overview](https://github.com/mage0r/AutoChanger/raw/master/Controller/Version3.9-howto-1.png?raw=true "Overview")
+![Overview](https://github.com/mage0r/AutoChanger/raw/master/images/Version3.9-howto-1.png?raw=true "Overview")
 
 * Default Programs.
-![Default Programs](https://github.com/mage0r/AutoChanger/raw/master/Controller/Version3.9-howto-2.png?raw=true "Default Programs")
+![Default Programs](https://github.com/mage0r/AutoChanger/raw/master/images/Version3.9-howto-2.png?raw=true "Default Programs")
 
 * Lets look at the display.
-![Display](https://github.com/mage0r/AutoChanger/raw/master/Controller/Version3.9-howto-3.png?raw=true "Display")
+![Display](https://github.com/mage0r/AutoChanger/raw/master/images/Version3.9-howto-3.png?raw=true "Display")
 
 * How to Program a sequence.
-![Programming](https://github.com/mage0r/AutoChanger/raw/master/Controller/Version3.9-howto-4.png?raw=true "Programming")
+![Programming](https://github.com/mage0r/AutoChanger/raw/master/images/Version3.9-howto-4.png?raw=true "Programming")
