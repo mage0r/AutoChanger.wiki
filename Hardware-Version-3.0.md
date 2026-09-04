@@ -10,3 +10,4 @@ FEATURES
 * Automatically change between 4 different colours.
 * Audio guides.
 * Programable colour order.
+* Break out for i2c.
