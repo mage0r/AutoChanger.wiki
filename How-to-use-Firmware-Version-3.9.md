@@ -5,7 +5,8 @@ It can easily shift between 4 different programable patterns.
 Here's a bit of a run through of how to attach the unit to your knitting machine and what the features of the unit are.
 
 ## Install on machine.
-\<comming soon\>
+![Remove old](https://github.com/mage0r/AutoChanger/raw/master/images/Version3.9-howto-5.png?raw=true "Remove Old")
+![Align New](https://github.com/mage0r/AutoChanger/raw/master/images/Version3.9-howto-6.png?raw=true "Align New")
 ------------
 
 ## What does everything do?
