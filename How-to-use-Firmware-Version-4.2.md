@@ -41,10 +41,10 @@ It (still) easily shifts between 4 different programable patterns.
 ![Programming](https://github.com/mage0r/AutoChanger/raw/master/images/Version4.2-howto-4.png?raw=true "Programming")
 
 ## Adjusting your Arms.
-![Programming](https://github.com/mage0r/AutoChanger/raw/master/images/Version4.2-howto-5.png?raw=true "Programming")
+![Arms](https://github.com/mage0r/AutoChanger/raw/master/images/Version4.2-howto-5.png?raw=true "TBD")
 
 ## Turn on Wifi or I2C.
-![Programming](https://github.com/mage0r/AutoChanger/raw/master/images/Version4.2-howto-6.png?raw=true "Programming")
+![WIFI](https://github.com/mage0r/AutoChanger/raw/master/images/Version4.2-howto-6.png?raw=true "TBD")
 
 #The Web Interface
 The biggest update, the unit is now Wifi Enabled and all operations can be completed with or without a local network.
