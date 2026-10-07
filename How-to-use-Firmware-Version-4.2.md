@@ -46,7 +46,7 @@ It (still) easily shifts between 4 different programable patterns.
 ## Turn on Wifi or I2C.
 ![WIFI](https://github.com/mage0r/AutoChanger/raw/master/images/Version4.2-howto-6.png?raw=true "TBD")
 
-#The Web Interface
+# The Web Interface
 The biggest update, the unit is now Wifi Enabled and all operations can be completed with or without a local network.
 
 ## First Run
