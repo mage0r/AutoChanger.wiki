@@ -1,9 +1,4 @@
-The AutoChanger is a stand alone unit that is powered by USBC connection.
-
-It can easily shift between 4 different programable patterns.
-
-Here's a bit of a run through of how to attach the unit to your knitting machine and what the features of the unit are.
-
+# Why is this version better?
 Firmware Version 4.2 is a major improvement over version 3.9 and includes:
 * Wifi onboard server
 * I2C Slave capabilities
@@ -11,14 +6,19 @@ Firmware Version 4.2 is a major improvement over version 3.9 and includes:
 * Extended pattern length out to 99.
 * The onboard OLED now includes improved programming options, Adjustments to the arm positions, Wifi controls and I2C controls.
 * The web interface is all new and includes
- * Live Animated arm positions.
- * Forward and Back buttons.
- * Pattern Reprogramming
- * System Details
- * Wifi control and join to existing networks.
- * i2c Control with customisable Slave address.
- * Arm Position Control.
- * Serial output and command interface with adjustable logging level.
+  * Live Animated arm positions.
+  * Forward and Back buttons.
+  * Pattern Reprogramming
+  * System Details
+  * Wifi control and join to existing networks.
+  * i2c Control with customisable Slave address.
+  * Arm Position Control.
+  * Serial output and command interface with adjustable logging level.
+
+# What hasn't changed.
+The AutoChanger is (still) a stand alone unit that is powered by USBC connection.
+
+It (still) easily shifts between 4 different programable patterns.
 
 ## Install on machine.
 ![Remove old](https://github.com/mage0r/AutoChanger/raw/master/images/Version3.9-howto-5.png?raw=true "Remove Old")
@@ -29,37 +29,43 @@ Firmware Version 4.2 is a major improvement over version 3.9 and includes:
 ![Overview](https://github.com/mage0r/AutoChanger/raw/master/images/Version3.9-howto-1.png?raw=true "Overview")
 ------------
 
-## Default Programs.
-![Default Programs](https://github.com/mage0r/AutoChanger/raw/master/images/Version3.9-howto-2.png?raw=true "Default Programs")
+## Default Patterns.
+![Default Patterns](https://github.com/mage0r/AutoChanger/raw/master/images/Version4.2-howto-2.png?raw=true "Default Programs")
 ------------
 
 ## Lets look at the display.
-![Display](https://github.com/mage0r/AutoChanger/raw/master/images/Version3.9-howto-3.png?raw=true "Display")
+![Display](https://github.com/mage0r/AutoChanger/raw/master/images/Version4.2-howto-3.png?raw=true "Display")
 ------------
 
-## How to Program a sequence.
-![Programming](https://github.com/mage0r/AutoChanger/raw/master/images/Version3.9-howto-4.png?raw=true "Programming")
+## How to Program a Pattern.
+![Programming](https://github.com/mage0r/AutoChanger/raw/master/images/Version4.2-howto-4.png?raw=true "Programming")
 
 ## Adjusting your Arms.
-![Programming](https://github.com/mage0r/AutoChanger/raw/master/images/Version3.9-howto-4.png?raw=true "Programming")
+![Programming](https://github.com/mage0r/AutoChanger/raw/master/images/Version4.2-howto-5.png?raw=true "Programming")
 
 ## Turn on Wifi or I2C.
-![Programming](https://github.com/mage0r/AutoChanger/raw/master/images/Version3.9-howto-4.png?raw=true "Programming")
+![Programming](https://github.com/mage0r/AutoChanger/raw/master/images/Version4.2-howto-6.png?raw=true "Programming")
 
-## The Web Interface.
-![Programming](https://github.com/mage0r/AutoChanger/raw/master/images/Version3.9-howto-4.png?raw=true "Programming")
+#The Web Interface
+The biggest update, the unit is now Wifi Enabled and all operations can be completed with or without a local network.
+
+## First Run
+![Join The Network](https://github.com/mage0r/AutoChanger/raw/master/images/Version4.2-howto-7.png?raw=true "Join The Network")
+
+## Operate and Edit Patterns.
+![Patterns](https://github.com/mage0r/AutoChanger/raw/master/images/Version4.2-howto-8.png?raw=true "Patterns")
 
 ## System Information.
-![Programming](https://github.com/mage0r/AutoChanger/raw/master/images/Version3.9-howto-4.png?raw=true "Programming")
+![System](https://github.com/mage0r/AutoChanger/raw/master/images/Version4.2-howto-9.png?raw=true "System")
 
-## Join your local wifi.
-![Programming](https://github.com/mage0r/AutoChanger/raw/master/images/Version3.9-howto-4.png?raw=true "Programming")
+## Adjust your wifi.
+![wifi](https://github.com/mage0r/AutoChanger/raw/master/images/Version4.2-howto-10.png?raw=true "wifi")
 
 ## Enable I2C.
-![Programming](https://github.com/mage0r/AutoChanger/raw/master/images/Version3.9-howto-4.png?raw=true "Programming")
+![I2C](https://github.com/mage0r/AutoChanger/raw/master/images/Version4.2-howto-11.png?raw=true "I2C")
 
 ## Adjust your Arms.
-![Programming](https://github.com/mage0r/AutoChanger/raw/master/images/Version3.9-howto-4.png?raw=true "Programming")
+![Arms](https://github.com/mage0r/AutoChanger/raw/master/images/Version4.2-howto-12.png?raw=true "Arms")
 
 ## The Serial Log.
-![Programming](https://github.com/mage0r/AutoChanger/raw/master/images/Version3.9-howto-4.png?raw=true "Programming")
+![Serial](https://github.com/mage0r/AutoChanger/raw/master/images/Version4.2-howto-13.png?raw=true "Serial")
