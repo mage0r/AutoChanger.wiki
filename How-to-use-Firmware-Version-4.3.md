@@ -1,5 +1,5 @@
 # Why is this version better?
-Firmware Version 4.2 is a major improvement over version 3.9 and includes:
+Firmware Version 4.3 is a major improvement over version 3.9 and includes:
 * Wifi onboard server
 * I2C Slave capabilities
 * A common Serial/I2C command interface.
@@ -41,10 +41,14 @@ It (still) easily shifts between 4 different programable patterns.
 ![Programming](https://github.com/mage0r/AutoChanger/raw/master/images/Version4.2-howto-4.png?raw=true "Programming")
 
 ## Adjusting your Arms.
-![Arms](https://github.com/mage0r/AutoChanger/raw/master/images/Version4.2-howto-5.png?raw=true "TBD")
+You normally won't need to do this.  I set them before I ship them.
+![Arms](https://github.com/mage0r/AutoChanger/raw/master/images/Version4.2-howto-5.png?raw=true "Adjusting Arms")
 
 ## Turn on Wifi or I2C.
-![WIFI](https://github.com/mage0r/AutoChanger/raw/master/images/Version4.2-howto-6.png?raw=true "TBD")
+![WIFI](https://github.com/mage0r/AutoChanger/raw/master/images/Version4.2-howto-6.png?raw=true "Wifi and i2c")
+
+## Turn on adjust Sensor or Buzzer.
+![WIFI](https://github.com/mage0r/AutoChanger/raw/master/images/Version4.2-howto-14.png?raw=true "Sensor and Buzzer")
 
 # The Web Interface
 The biggest update, the unit is now Wifi Enabled and all operations can be completed with or without a local network.
